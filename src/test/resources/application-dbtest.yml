@@ -1,0 +1,4 @@
+# DB テスト専用の設定。日記の入った diary には接続しない
+spring:
+  datasource:
+    url: ${DB_TEST_URL:jdbc:postgresql://localhost:5432/diary_test}

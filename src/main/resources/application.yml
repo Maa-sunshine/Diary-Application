@@ -1,6 +1,11 @@
 spring:
   application:
     name: diary-application
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/diary}
+    # 指定がなければ、Postgres.app の初期設定（PC のユーザー名、パスワードなし）でつなぐ
+    username: ${DB_USERNAME:${user.name}}
+    password: ${DB_PASSWORD:}
 
 server:
   # ログイン機能がないため、自分の PC からだけ接続できるようにする
