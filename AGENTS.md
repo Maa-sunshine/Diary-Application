@@ -9,7 +9,7 @@ Claude Code と Codex の共通ルール。Claude Code は `CLAUDE.md`（中身�
 
 ## 技術
 
-Java 21 / Spring Boot 4.2 系 / Maven / PostgreSQL 18 / Flyway / Spring Data JPA / JUnit。画面は `static/` の HTML・CSS・JavaScript。開発ツールは STS 5.4.0。
+Java 21 / Spring Boot 4.2 系 / Maven / PostgreSQL 18 または 19 / Flyway / Spring Data JPA / JUnit。画面は `static/` の HTML・CSS・JavaScript。開発ツールは STS 5.4.0。
 
 Spring Boot 4 は 3 系と名前が違うものがある。古い例を写さず、公式ドキュメントで確認する。
 

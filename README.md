@@ -8,7 +8,7 @@
 ## 準備
 
 - Java 21
-- PostgreSQL 18（Mac では [Postgres.app](https://postgresapp.com/downloads) が簡単です）
+- PostgreSQL 18 または 19（Mac では [Postgres.app](https://postgresapp.com/downloads) が簡単です）
 
 PostgreSQL を起動し、DBeaver などで日記用のデータベースを作ります。
 
