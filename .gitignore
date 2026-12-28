@@ -1,0 +1,36 @@
+# 秘密情報・ローカル設定（公開リポジトリなので絶対にコミットしない）
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.yaml
+application-local.properties
+
+# 日記の実データを含みうるファイル
+*.dump
+*.backup
+/backup/
+
+# ビルド結果
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# STS / Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+bin/
+
+# IntelliJ / VS Code
+.idea/
+*.iml
+.vscode/
+
+# その他
+.DS_Store
+*.log
+.claude/settings.local.json
