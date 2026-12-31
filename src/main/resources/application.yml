@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: diary-application
+
+server:
+  # ログイン機能がないため、自分の PC からだけ接続できるようにする
+  address: 127.0.0.1
+  port: 8080
