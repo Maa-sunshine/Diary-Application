@@ -1,0 +1,7 @@
+# PostgreSQL にパスワードを設定している場合だけ使う見本。
+# このファイルを application-local.yml という名前でコピーし、値を書き換えて、
+# プロファイル local で起動する。application-local.yml は Git の対象外。
+spring:
+  datasource:
+    username: your_username
+    password: your_password

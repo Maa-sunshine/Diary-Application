@@ -16,7 +16,7 @@
 ### バージョン
 
 - 開発ツール：Spring Tool Suite（STS）5.4.0
-- Java 21 / Spring Boot 4.2 系 / Maven / PostgreSQL 18
+- Java 21 / Spring Boot 4.2 系 / Maven / PostgreSQL 18 または 19
 - 講座で指定されたバージョンがあれば、ステップ1の前にそちらへ合わせる。
 
 ## 2. 機能（MVP）
