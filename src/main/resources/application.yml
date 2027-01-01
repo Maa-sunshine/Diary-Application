@@ -6,6 +6,12 @@ spring:
     # 指定がなければ、Postgres.app の初期設定（PC のユーザー名、パスワードなし）でつなぐ
     username: ${DB_USERNAME:${user.name}}
     password: ${DB_PASSWORD:}
+  jpa:
+    # 画面や JSON を作る段階で、意図しない DB アクセスが起きないようにする
+    open-in-view: false
+    hibernate:
+      # テーブルの作成・変更は Flyway だけで行い、Hibernate は照合だけする
+      ddl-auto: validate
 
 server:
   # ログイン機能がないため、自分の PC からだけ接続できるようにする
